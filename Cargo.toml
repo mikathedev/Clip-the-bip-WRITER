@@ -1,0 +1,11 @@
+[package]
+name = "ClipboardWriter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+home = "0.5.12"
+wayland-clipboard-listener = "0.6.1"
+glib = "0.22.7"
+image = "0.25.10"
+rusqlite = "0.39.0"
